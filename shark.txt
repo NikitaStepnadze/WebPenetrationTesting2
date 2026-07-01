@@ -1,0 +1,9 @@
+During the assessment, I observed that normal text input was returned unchanged. However, when I entered the payload `${7*7}`, the application returned `49` instead of the literal string. This indicated that the input was being evaluated as a server-side template expression rather than treated as plain text, confirming the presence of a **Server-Side Template Injection (SSTI)** vulnerability.
+
+The expression `${7*7}` performs a simple multiplication on the server, where `7 * 7 = 49`, proving that arbitrary template expressions could be executed.
+
+After confirming the vulnerability, I used the payload 
+
+${__import__('os').popen('cat flag').read()}
+
+. The `__import__('os')` function imports Python's `os` module, `popen('cat flag')` executes the system command `cat flag`, and `.read()` reads the command's output. As a result, the contents of the `flag` file were returned in the application's response, revealing the CTF flag.

